@@ -1,0 +1,9 @@
+package com.ndd.hospitalclient.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.ndd.hospitalclient.entity.Patient;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface PatientMapper extends BaseMapper<Patient> {
+}
